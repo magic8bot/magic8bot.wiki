@@ -1,5 +1,9 @@
 Welcome to the magic8bot wiki!
 
+```diff
+- This document and the bot are a work in progress.
+```
+
 ## General Information
 
 ## How to Install
