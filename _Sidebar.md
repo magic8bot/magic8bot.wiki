@@ -1,0 +1,6 @@
+* [Install](./Install)
+  * [Linux](./Install#linux)
+  * [macOS](./Install#macos)
+  * [Windows](./Install#windows)
+  * [Docker](./Install#docker)
+* [Configuration](./configuration)
