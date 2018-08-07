@@ -1,3 +1,4 @@
+* [How it Works](./how-it-works)
 * [Install](./Install)
   * [Linux](./Install#linux)
   * [macOS](./Install#macos)
