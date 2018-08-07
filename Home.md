@@ -7,6 +7,7 @@ Welcome to the magic8bot wiki!
 * [Linux](./Install#linux)
 * [macOS](./Install#macos)
 * [Windows](./Install#windows)
+* [Docker](./Install#docker)
 
 ## How to Use
 
