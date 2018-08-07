@@ -11,4 +11,10 @@ Welcome to the magic8bot wiki!
 
 ## How to Use
 
+* [Configuration](./Configuration)
+
 ## Troubleshooting
+
+## Contributing
+
+* [How it Works](./how-it-works)
