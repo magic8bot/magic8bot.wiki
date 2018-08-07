@@ -1,6 +1,6 @@
 ## Linux
 
-## MacOS
+## macOS
 
 ## Windows
 
