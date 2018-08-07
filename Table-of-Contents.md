@@ -4,7 +4,9 @@ Welcome to the magic8bot wiki!
 
 ## How to Install
 
-* [Install](#install)
+* [Linux](./install/linux)
+* [macOS](./install/macos)
+* Windows
 
 ## How to Use
 
