@@ -22,3 +22,4 @@ Welcome to the magic8bot wiki!
 ## Contributing
 
 * [How it Works](./how-it-works)
+* [Development-Info](./Development-Information)
