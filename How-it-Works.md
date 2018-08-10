@@ -14,7 +14,7 @@
 
 ## Engine
 
-`Engines` are layers of abstraction that are responsible for discreet pieces of functionality relating to an exchange. An `Engine` does not hold any internal state except for some initialization configurations and those properties should be readonly/immutable.
+`Engines` are layers of abstraction that are responsible for discret pieces of functionality relating to an exchange. An `Engine` does not hold any internal state except for some initialization configurations and those properties should be readonly/immutable.
 
 There are several `Engines` in magic8bot.
 
