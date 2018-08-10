@@ -12,4 +12,4 @@
   * [Windows](./Install#windows)
   * [Docker](./Install#docker)
 * [Configuration](./configuration)
-* [Development-Info](./Development-Infomation)
+* [Development-Info](./Development-Info)
