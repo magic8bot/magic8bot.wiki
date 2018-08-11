@@ -72,6 +72,8 @@ trades.forEach(trade => {
 
 All of the bot's internal run-time memory is kept in a `Store`. This should be the only place in the code that directly reads and writes to the database. There should be no business logic in a `Store` it's sole responsibilities are to read, save, keep, and emit data.
 
+Store are singletons and should never be directly instantiated.
+
 ### Magic8bots Stores
 
 - `MarkerStore`
