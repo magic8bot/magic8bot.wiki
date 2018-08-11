@@ -10,8 +10,8 @@
 - Exchange
 - [Lib](#lib)
 - [Store](#store)
-- [Wallet](#wallet)
 - Strategy
+- [Wallet](#wallet)
 
 ## Core
 
