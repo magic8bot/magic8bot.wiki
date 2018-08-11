@@ -1,4 +1,5 @@
 * [How it Works](./how-it-works)
+  * [Core](./how-it-works#core)
   * [Engine](./how-it-works#engine)
   * [EventBus](./how-it-works#event-bus)
   * Exchange
