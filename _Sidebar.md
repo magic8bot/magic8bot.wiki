@@ -1,8 +1,8 @@
 * [How it Works](./how-it-works)
   * [Core](./how-it-works#core)
   * [Engine](./how-it-works#engine)
-  * [EventBus](./how-it-works#event-bus)
   * Exchange
+  * [EventBus](./how-it-works#event-bus)
   * [Lib](./how-it-works#lib)
   * [Store](./how-it-works#store)
   * Strategy
