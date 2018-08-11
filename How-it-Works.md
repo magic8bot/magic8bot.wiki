@@ -15,7 +15,7 @@
 
 ## Core
 
-`Corea` are a the basic workers/runners of the entire not. They orchestrate most of the internal operations and instantiations.
+`Cores` are a the basic workers/runners of the entire not. They orchestrate most of the internal operations and instantiations.
 
 ### Magic8bot Cores
 
