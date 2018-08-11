@@ -14,32 +14,20 @@
 
 ## Engine
 
-`Engines` are layers of abstraction that are responsible for discret pieces of functionality relating to an exchange. An `Engine` does not hold any internal state except for some initialization configurations and those properties should be readonly/immutable.
+`Engines` are layers of abstraction that are responsible for discrete pieces of functionality relating to an exchange. An `Engine` does not hold any internal state except for some initialization configurations and those properties should be read-only/immutable.
 
 There are several `Engines` in magic8bot.
 
 ### Magic8bot Engines
-- `ExchangeEngine`
-  - _This is not technically an `Engine` and most of this functionality will be moved into `Core`_
-  - Currently responsible for initializing:
-    - `TradeEngine`
-    - `StrategyEngine` _(for each configured strategy)_
 - `OrderEngine`
   - Initializes the `QuoteEngine`
   - Creates new orders on an exchange
   - Monitors and adjusts open orders
 - `QuoteEngine`
   - Returns a new buy or sell quote for a specific exchange + symbol combination
-- `StrategyEngine`
-  - _Also technically not an `Engine` and will be moved into `Core`_
-  - Currently responsible for initializing:
-    - `Strategy`
-    - `PeriodStore`
-    - `OrderEngine`
-    - `WalletStore`
 - `TradeEngine`
   - Backfills exchange trade data
-  - After backfill it will poll the exchange for new trades
+  - After backfill, it will poll the exchange for new trades
 
 ## EventBus
 
@@ -63,12 +51,12 @@ trades.forEach((trade) => {
 
 ## Store
 
-All of the bot's internal run-time memory is kept in a `Store`. This should be the only place in the code that directly reads and write to the database. There should be no business logic in a `Store` it's sole responsibilities are to read, save, keep, and emit data.
+All of the bot's internal run-time memory is kept in a `Store`. This should be the only place in the code that directly reads and writes to the database. There should be no business logic in a `Store` it's sole responsibilities are to read, save, keep, and emit data.
 
 ### Magic8bots Stores
 
 - `MarkerStore`
-  - Keeps track of the current cursor (last trade received from exchange) for an exchange + symbol combination
+  - Keeps track of the current cursor (last trade received from the exchange) for an exchange + symbol combination
   - Saves and Loads markers from the database
 - `OptionStore` _(not yet implemented)_
   - Keeps the configuration of the bot
