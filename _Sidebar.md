@@ -5,8 +5,8 @@
   * Exchange
   * [Lib](./how-it-works#lib)
   * [Store](./how-it-works#store)
-  * [Wallet](./how-it-works#wallet)
   * Strategy
+  * [Wallet](./how-it-works#wallet)
 * [Install](./Install)
   * [Linux](./Install#linux)
   * [macOS](./Install#macos)
