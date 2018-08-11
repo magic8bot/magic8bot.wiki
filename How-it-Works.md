@@ -6,8 +6,8 @@
 
 - [Core](#core)
 - [Engine](#engine)
-- [EventBus](#event-bus)
 - Exchange
+- [EventBus](#event-bus)
 - [Lib](#lib)
 - [Store](#store)
 - Strategy
