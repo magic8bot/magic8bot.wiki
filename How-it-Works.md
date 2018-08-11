@@ -4,6 +4,7 @@
 
 # Key Concepts
 
+- [Core](#core)
 - [Engine](#engine)
 - [EventBus](#event-bus)
 - Exchange
@@ -12,6 +13,21 @@
 - [Wallet](#wallet)
 - Strategy
 
+## Core
+
+`Corea` are a the basic workers/runners of the entire not. They orchestrate most of the internal operations and instantiations.
+
+### Magic8bot Cores
+
+- `Core`
+  - This is the main entry point into the bot
+  - Initializes an `ExchangeCore` for each configured exchange
+- `ExchangeCore`
+  - This is the main entry point into the exchange
+  - Initializes a `StrategyCore` for each configured strategy
+- `StrategyCore`
+  - This is the main entry point into the strategy
+
 ## Engine
 
 `Engines` are layers of abstraction that are responsible for discrete pieces of functionality relating to an exchange. An `Engine` does not hold any internal state except for some initialization configurations and those properties should be read-only/immutable.
@@ -19,6 +35,7 @@
 There are several `Engines` in magic8bot.
 
 ### Magic8bot Engines
+
 - `OrderEngine`
   - Initializes the `QuoteEngine`
   - Creates new orders on an exchange
@@ -38,11 +55,13 @@ Magic8bot leverages the nested nature of the `EventBus` to create a tree of `top
 ### pseudo-code example:
 
 ```typescript
-const trades = await this.exchangeProvider.getTrades('gdax', 'btc/usd')
+const trades = await this.exchangeProvider.getTrades("gdax", "btc/usd");
 
-trades.forEach((trade) => {
-  eventBus.get('new trade')('gdax')('btc/usd').emit(trade)
-})
+trades.forEach(trade => {
+  eventBus
+    .get("new trade")("gdax")("btc/usd")
+    .emit(trade);
+});
 ```
 
 ## Lib
@@ -91,8 +110,8 @@ An `Adjustment` needs to be created in order to init or update a `Wallet`. There
 
 ```typescript
 interface Adjustment {
-  currency: number
-  asset: number
-  type: 'init' | 'newOrder' | 'cancelOrder' | 'fillOrder'
+  currency: number;
+  asset: number;
+  type: "init" | "newOrder" | "cancelOrder" | "fillOrder";
 }
 ```
