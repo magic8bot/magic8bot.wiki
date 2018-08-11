@@ -76,6 +76,8 @@ Store are singletons and should never be directly instantiated.
 
 ### Magic8bots Stores
 
+- `AdjustmentStore`
+  - Keeps track of all changes made to a [Wallet](#wallet)
 - `MarkerStore`
   - Keeps track of the current cursor (last trade received from the exchange) for an exchange + symbol combination
   - Saves and Loads markers from the database
