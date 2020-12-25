@@ -1,16 +1,1 @@
-* [How it Works](./how-it-works)
-  * [Core](./how-it-works#core)
-  * [Engine](./how-it-works#engine)
-  * Exchange
-  * [EventBus](./how-it-works#event-bus)
-  * [Lib](./how-it-works#lib)
-  * [Store](./how-it-works#store)
-  * Strategy
-  * [Wallet](./how-it-works#wallet)
-* [Install](./Install)
-  * [Linux](./Install#linux)
-  * [macOS](./Install#macos)
-  * [Windows](./Install#windows)
-  * [Docker](./Install#docker)
-* [Configuration](./configuration)
-* [Development-Info](./Development-Information)
+ 
